@@ -1,0 +1,759 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-11-21">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="attr" type="string" />
+      <attribute id="1" title="video_channel" type="string" />
+    </attributes>
+    <nodes>
+      <node id="5hBVs8jS6_vCAFsHOjvKcA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="e3qUb9_LSSh8wy0Oa62tnA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="xtge0HvJ0o9aAicDjHQkGQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="aQYt7BY9xW-Pxfajb6bSlQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="yeCwciWsRvcfQ_fEfTF1Ew" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="MZCLpwJKEG5SOd7Ij3WMxQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="I_Wry8ROzibHG44UBImpiQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="B7ufSD7jAmrX-XrvEI0gJA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="ZL1HIOJhqWVIifBYWx3n1w" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="6o6NRcXoeF0wSxqVUbnlsQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="yYvQCpuWp4oom0J2siSsDQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="LVKnm8I0xQyytDeTfHtmWw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="bX9i8t_aDYwy5R-71jONOQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="r9PblwSu0b9JmiTATvAYQA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="xFfABaQn0PP8XwwzC-R2aQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="1FYNKLsNf8QUCwWTOPvq1A" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="UONY8LtLnP2srVYWlBQq7w" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="4SeSiAArL8QRPuy0fna_Eg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="bcHjdarUPLLuw6AGRVX5iw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="4nV7XH5d2kihzBORJ18Kvg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="OB3aLLyP88Jq530mZsz9Qg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="WuW4zjE-n1RQBV4VFtAA4g" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="A1C0S8yAkDyB2Lqkat2YQA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="KrkzeoJ_QLYLQKvGTQpU_Q" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="9cQ-KKNubJhFkeJpvPDcLg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="QwWhWRGnz0FVumEeJX2TFA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="gO3ZNwVQ9Zg9QVJLb8uKNA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="2N5RYhnRptZf0LB_K7TQGg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="Y4mPV_nntkljE5ex7MYtiA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="mpbm9vdY7H4EKazr43BSig" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="D_bqG3-1jcHdqBKTYnVpQw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="REFt94-uGz30GAUgIvC00A" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="LV1DzJYFjXT5uXKLl8Yzcw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="UartS2dPtcpOyI6an6DZjw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="jsXdjhmyEUrwJ9VYgEWIwA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="uqcnj84d9EA0G7FZ4ObpRg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="BRro3x9eeHYLngIEApSqfg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="PXFPxmBHe2GLhZ05K79G9Q" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="orcd0TjNFO1xKmFzTtBcAg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="St0qxTCozZeseByj017_zw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="JSgNje2LP0l12KZWOWXfHw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="Fy7Ndmvd6x_7Z4O2LQTJVA" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="y_RJh1iYSy6VyeppRrmDsg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="U_rg2PcXiD2D8fitVxbYjg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="asaFotPPK2u4LGFmu0pxNw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="V5O03avBJyNJhOfpcYo5nQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="9JFZKxc2g-oG-KKO2ryntw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="paaVvMDXPEF8t5JNSU8APw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="hPs5-_BxNTIXYN2fVDZYWQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="O03_DSZrIKuotEYz8yeleQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="ci7gK2kqyBN7uD-YseEOkg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="h0rXa-c8OI2rrvFV3wgy5g" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="KuCVfQqAd0o2BvSaPFeJdg" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="DbGJb7MslZUfMuL4qtp2xw" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="C8ttBvWpzADxvVTQeFhPlQ" label="">
+        <attvalues>
+          <attvalue for="0" value="User" />
+        </attvalues>
+      </node>
+      <node id="qtz76-SRX9k" label="PeaceGeeks">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="PeaceGeeks" />
+        </attvalues>
+      </node>
+      <node id="UPWxfDFpBN4" label="salam channel">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="salam channel" />
+        </attvalues>
+      </node>
+      <node id="DvTx_EjHf5E" label="Tu Was">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Tu Was" />
+        </attvalues>
+      </node>
+      <node id="ZNV1_ZGfQrc" label="وكالة يونيوز للاخبار">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="وكالة يونيوز للاخبار" />
+        </attvalues>
+      </node>
+      <node id="IKvt0lqXkTU" label="Jamarl Thomas">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Jamarl Thomas" />
+        </attvalues>
+      </node>
+      <node id="rzpWQP3KaEw" label="R&amp;U Videos">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="R&amp;U Videos" />
+        </attvalues>
+      </node>
+      <node id="aWcEF-VAoiA" label="Nial Elkim">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Nial Elkim" />
+        </attvalues>
+      </node>
+      <node id="hcd0wqT9SX4" label="Sovereign News">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Sovereign News" />
+        </attvalues>
+      </node>
+      <node id="YG9iMYrcFcY" label="RT">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="RT" />
+        </attvalues>
+      </node>
+      <node id="zZVidH9NAuQ" label="The Outer Light">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="The Outer Light" />
+        </attvalues>
+      </node>
+      <node id="lKiiKtEcx9Q" label="LibertyLOL">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="LibertyLOL" />
+        </attvalues>
+      </node>
+      <node id="Q1TtlgA7qOo" label="MLM">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="MLM" />
+        </attvalues>
+      </node>
+      <node id="covOXE5Twp4" label="Brigadeiro e Bacon">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Brigadeiro e Bacon" />
+        </attvalues>
+      </node>
+      <node id="_5WGWHwKf-4" label="HHO Kit HHO Generator Hydrogen Kit">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="HHO Kit HHO Generator Hydrogen Kit" />
+        </attvalues>
+      </node>
+      <node id="hxIUgNpqjC0" label="Twiggie Hecate">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Twiggie Hecate" />
+        </attvalues>
+      </node>
+      <node id="XH11Co4_1kU" label="Proletarian TV">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Proletarian TV" />
+        </attvalues>
+      </node>
+      <node id="-ilNuSh1Fgw" label="Edu e Renan">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Edu e Renan" />
+        </attvalues>
+      </node>
+      <node id="IamcFOosbGA" label="Eva K Bartlett">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Eva K Bartlett" />
+        </attvalues>
+      </node>
+      <node id="lWYMsDc-30w" label="Nizar Abboud">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Nizar Abboud" />
+        </attvalues>
+      </node>
+      <node id="w1USXt7xS5k" label="Jamarl Thomas">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Jamarl Thomas" />
+        </attvalues>
+      </node>
+      <node id="cKylUtWMLGM" label="The Last American Vagabond">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="The Last American Vagabond" />
+        </attvalues>
+      </node>
+      <node id="BSrGuEmf4f0" label="goingundergroundRT">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="goingundergroundRT" />
+        </attvalues>
+      </node>
+      <node id="su2H0CJ60Oo" label="antikriegTV">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="antikriegTV" />
+        </attvalues>
+      </node>
+      <node id="T_uY9eMm2qM" label="SoulJa Of GOD">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="SoulJa Of GOD" />
+        </attvalues>
+      </node>
+      <node id="_r4ZxCl1tSE" label="The Last American Vagabond">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="The Last American Vagabond" />
+        </attvalues>
+      </node>
+      <node id="nKFuYRWPh4g" label="InfoStrike">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="InfoStrike" />
+        </attvalues>
+      </node>
+      <node id="dSG0sZSuanA" label="vanessa beeley">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="vanessa beeley" />
+        </attvalues>
+      </node>
+      <node id="HkHb0E3I80I" label="The Jimmy Dore Show">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="The Jimmy Dore Show" />
+        </attvalues>
+      </node>
+      <node id="qFfGmTgaa0M" label="The Last American Vagabond">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="The Last American Vagabond" />
+        </attvalues>
+      </node>
+      <node id="O31d9cRuKtE" label="One America News Network">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="One America News Network" />
+        </attvalues>
+      </node>
+      <node id="amtWcEq1XHQ" label="The Last American Vagabond">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="The Last American Vagabond" />
+        </attvalues>
+      </node>
+      <node id="sVZjVhcoCQE" label="R&amp;U Videos">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="R&amp;U Videos" />
+        </attvalues>
+      </node>
+      <node id="pV-PIuVgAM0" label="R&amp;U Videos">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="R&amp;U Videos" />
+        </attvalues>
+      </node>
+      <node id="MbJyZcsrCqo" label="اخبار 24">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="اخبار 24" />
+        </attvalues>
+      </node>
+      <node id="d7hyJPUhSs8" label="BBE">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="BBE" />
+        </attvalues>
+      </node>
+      <node id="TEbHM0aIako" label="The Last American Vagabond">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="The Last American Vagabond" />
+        </attvalues>
+      </node>
+      <node id="HtPBRggPRoM" label="CBS News">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="CBS News" />
+        </attvalues>
+      </node>
+      <node id="1E8lsdYL6C0" label="Daily Mail">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Daily Mail" />
+        </attvalues>
+      </node>
+      <node id="cYMFF93Ev4Y" label="Alex Rolling">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Alex Rolling" />
+        </attvalues>
+      </node>
+      <node id="0nm1GUG90qg" label="Jason Unruhe">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Jason Unruhe" />
+        </attvalues>
+      </node>
+      <node id="HFjhUbaAAMk" label="CBS News">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="CBS News" />
+        </attvalues>
+      </node>
+      <node id="nVratTvQAt8" label="Vesti News">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Vesti News" />
+        </attvalues>
+      </node>
+      <node id="6mXXTITdcVo" label="أحمد حرقان Ahmed Harkan">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="أحمد حرقان Ahmed Harkan" />
+        </attvalues>
+      </node>
+      <node id="38HO20pgEMM" label="One America News Network">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="One America News Network" />
+        </attvalues>
+      </node>
+      <node id="yFuJlqKIITw" label="X22Report">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="X22Report" />
+        </attvalues>
+      </node>
+      <node id="iS7H4CyvWAY" label="Enab Baladi">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Enab Baladi" />
+        </attvalues>
+      </node>
+      <node id="RsXAdJw2oaU" label="R&amp;U Videos">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="R&amp;U Videos" />
+        </attvalues>
+      </node>
+      <node id="X07-c6KDixs" label="Baladi-News Network">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Baladi-News Network" />
+        </attvalues>
+      </node>
+      <node id="d7SSARCvVIc" label="Jamarl Thomas">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Jamarl Thomas" />
+        </attvalues>
+      </node>
+      <node id="YTKcJDQpEpQ" label="Nizar Abboud">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Nizar Abboud" />
+        </attvalues>
+      </node>
+      <node id="9gXHcOIhB7s" label="Global Defense &amp; Security">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Global Defense &amp; Security" />
+        </attvalues>
+      </node>
+      <node id="CV9eHuJz-WQ" label="RT America">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="RT America" />
+        </attvalues>
+      </node>
+      <node id="UlONZ01SV5w" label="Vesti News">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Vesti News" />
+        </attvalues>
+      </node>
+      <node id="JD8_1k4FMes" label="Jason Unruhe">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Jason Unruhe" />
+        </attvalues>
+      </node>
+      <node id="Ekcm55YzdBg" label="Jason Unruhe">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Jason Unruhe" />
+        </attvalues>
+      </node>
+      <node id="2GYNmLYlzKs" label="Step News Agency">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Step News Agency" />
+        </attvalues>
+      </node>
+      <node id="nC2B-FCjp7w" label="مـديـنـة حـريـتـان">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="مـديـنـة حـريـتـان" />
+        </attvalues>
+      </node>
+      <node id="_gZxGSks8F0" label="نداء سوريا">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="نداء سوريا" />
+        </attvalues>
+      </node>
+      <node id="qIEXSEBTCbk" label="الدفاع المدني السوري في محافظة ادلب">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="الدفاع المدني السوري في محافظة ادلب" />
+        </attvalues>
+      </node>
+      <node id="9YTEDjruQEg" label="الدفاع المدني السوري في محافظة ادلب">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="الدفاع المدني السوري في محافظة ادلب" />
+        </attvalues>
+      </node>
+      <node id="74th1MP0xNQ" label="الدفاع المدني السوري في محافظة ادلب">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="الدفاع المدني السوري في محافظة ادلب" />
+        </attvalues>
+      </node>
+      <node id="JJvY8jJemqc" label="Fault Lines Radio">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Fault Lines Radio" />
+        </attvalues>
+      </node>
+      <node id="aZQsFdUa-bs" label="Review Current World News">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Review Current World News" />
+        </attvalues>
+      </node>
+      <node id="bw5pKcUtg8Q" label="Anon News Feed">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Anon News Feed" />
+        </attvalues>
+      </node>
+      <node id="NWkBccBtGAw" label="Craig Mason's Reasonable Conversation Channel">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="Craig Mason's Reasonable Conversation Channel" />
+        </attvalues>
+      </node>
+      <node id="q_kISdtdRyo" label="الدفاع المدني السوري في محافظة ادلب">
+        <attvalues>
+          <attvalue for="0" value="Video" />
+          <attvalue for="1" value="الدفاع المدني السوري في محافظة ادلب" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="5hBVs8jS6_vCAFsHOjvKcA" target="qIEXSEBTCbk" id="0" />
+      <edge source="5hBVs8jS6_vCAFsHOjvKcA" target="9YTEDjruQEg" id="1" />
+      <edge source="5hBVs8jS6_vCAFsHOjvKcA" target="74th1MP0xNQ" id="2" />
+      <edge source="5hBVs8jS6_vCAFsHOjvKcA" target="q_kISdtdRyo" id="3" />
+      <edge source="e3qUb9_LSSh8wy0Oa62tnA" target="qtz76-SRX9k" id="4" />
+      <edge source="xtge0HvJ0o9aAicDjHQkGQ" target="BSrGuEmf4f0" id="5" />
+      <edge source="aQYt7BY9xW-Pxfajb6bSlQ" target="UPWxfDFpBN4" id="6" />
+      <edge source="yeCwciWsRvcfQ_fEfTF1Ew" target="DvTx_EjHf5E" id="7" />
+      <edge source="MZCLpwJKEG5SOd7Ij3WMxQ" target="UlONZ01SV5w" id="8" />
+      <edge source="I_Wry8ROzibHG44UBImpiQ" target="dSG0sZSuanA" id="9" />
+      <edge source="B7ufSD7jAmrX-XrvEI0gJA" target="ZNV1_ZGfQrc" id="10" />
+      <edge source="ZL1HIOJhqWVIifBYWx3n1w" target="cKylUtWMLGM" id="11" />
+      <edge source="ZL1HIOJhqWVIifBYWx3n1w" target="_r4ZxCl1tSE" id="12" />
+      <edge source="ZL1HIOJhqWVIifBYWx3n1w" target="qFfGmTgaa0M" id="13" />
+      <edge source="ZL1HIOJhqWVIifBYWx3n1w" target="amtWcEq1XHQ" id="14" />
+      <edge source="6o6NRcXoeF0wSxqVUbnlsQ" target="IKvt0lqXkTU" id="15" />
+      <edge source="6o6NRcXoeF0wSxqVUbnlsQ" target="w1USXt7xS5k" id="16" />
+      <edge source="6o6NRcXoeF0wSxqVUbnlsQ" target="d7SSARCvVIc" id="17" />
+      <edge source="yYvQCpuWp4oom0J2siSsDQ" target="rzpWQP3KaEw" id="18" />
+      <edge source="yYvQCpuWp4oom0J2siSsDQ" target="sVZjVhcoCQE" id="19" />
+      <edge source="yYvQCpuWp4oom0J2siSsDQ" target="pV-PIuVgAM0" id="20" />
+      <edge source="yYvQCpuWp4oom0J2siSsDQ" target="RsXAdJw2oaU" id="21" />
+      <edge source="LVKnm8I0xQyytDeTfHtmWw" target="IamcFOosbGA" id="22" />
+      <edge source="bX9i8t_aDYwy5R-71jONOQ" target="aWcEF-VAoiA" id="23" />
+      <edge source="r9PblwSu0b9JmiTATvAYQA" target="su2H0CJ60Oo" id="24" />
+      <edge source="xFfABaQn0PP8XwwzC-R2aQ" target="hcd0wqT9SX4" id="25" />
+      <edge source="1FYNKLsNf8QUCwWTOPvq1A" target="YG9iMYrcFcY" id="26" />
+      <edge source="UONY8LtLnP2srVYWlBQq7w" target="zZVidH9NAuQ" id="27" />
+      <edge source="4SeSiAArL8QRPuy0fna_Eg" target="lKiiKtEcx9Q" id="28" />
+      <edge source="bcHjdarUPLLuw6AGRVX5iw" target="Q1TtlgA7qOo" id="29" />
+      <edge source="4nV7XH5d2kihzBORJ18Kvg" target="covOXE5Twp4" id="30" />
+      <edge source="OB3aLLyP88Jq530mZsz9Qg" target="_5WGWHwKf-4" id="31" />
+      <edge source="WuW4zjE-n1RQBV4VFtAA4g" target="hxIUgNpqjC0" id="32" />
+      <edge source="A1C0S8yAkDyB2Lqkat2YQA" target="XH11Co4_1kU" id="33" />
+      <edge source="KrkzeoJ_QLYLQKvGTQpU_Q" target="O31d9cRuKtE" id="34" />
+      <edge source="9cQ-KKNubJhFkeJpvPDcLg" target="-ilNuSh1Fgw" id="35" />
+      <edge source="QwWhWRGnz0FVumEeJX2TFA" target="nVratTvQAt8" id="36" />
+      <edge source="gO3ZNwVQ9Zg9QVJLb8uKNA" target="HFjhUbaAAMk" id="37" />
+      <edge source="2N5RYhnRptZf0LB_K7TQGg" target="lWYMsDc-30w" id="38" />
+      <edge source="2N5RYhnRptZf0LB_K7TQGg" target="YTKcJDQpEpQ" id="39" />
+      <edge source="Y4mPV_nntkljE5ex7MYtiA" target="38HO20pgEMM" id="40" />
+      <edge source="mpbm9vdY7H4EKazr43BSig" target="T_uY9eMm2qM" id="41" />
+      <edge source="D_bqG3-1jcHdqBKTYnVpQw" target="nKFuYRWPh4g" id="42" />
+      <edge source="REFt94-uGz30GAUgIvC00A" target="HkHb0E3I80I" id="43" />
+      <edge source="LV1DzJYFjXT5uXKLl8Yzcw" target="HkHb0E3I80I" id="44" />
+      <edge source="UartS2dPtcpOyI6an6DZjw" target="TEbHM0aIako" id="45" />
+      <edge source="jsXdjhmyEUrwJ9VYgEWIwA" target="MbJyZcsrCqo" id="46" />
+      <edge source="uqcnj84d9EA0G7FZ4ObpRg" target="d7hyJPUhSs8" id="47" />
+      <edge source="BRro3x9eeHYLngIEApSqfg" target="HtPBRggPRoM" id="48" />
+      <edge source="BRro3x9eeHYLngIEApSqfg" target="HFjhUbaAAMk" id="49" />
+      <edge source="PXFPxmBHe2GLhZ05K79G9Q" target="1E8lsdYL6C0" id="50" />
+      <edge source="orcd0TjNFO1xKmFzTtBcAg" target="0nm1GUG90qg" id="51" />
+      <edge source="orcd0TjNFO1xKmFzTtBcAg" target="JD8_1k4FMes" id="52" />
+      <edge source="orcd0TjNFO1xKmFzTtBcAg" target="Ekcm55YzdBg" id="53" />
+      <edge source="St0qxTCozZeseByj017_zw" target="cYMFF93Ev4Y" id="54" />
+      <edge source="JSgNje2LP0l12KZWOWXfHw" target="6mXXTITdcVo" id="55" />
+      <edge source="Fy7Ndmvd6x_7Z4O2LQTJVA" target="yFuJlqKIITw" id="56" />
+      <edge source="y_RJh1iYSy6VyeppRrmDsg" target="yFuJlqKIITw" id="57" />
+      <edge source="U_rg2PcXiD2D8fitVxbYjg" target="yFuJlqKIITw" id="58" />
+      <edge source="asaFotPPK2u4LGFmu0pxNw" target="iS7H4CyvWAY" id="59" />
+      <edge source="V5O03avBJyNJhOfpcYo5nQ" target="2GYNmLYlzKs" id="60" />
+      <edge source="V5O03avBJyNJhOfpcYo5nQ" target="_gZxGSks8F0" id="61" />
+      <edge source="9JFZKxc2g-oG-KKO2ryntw" target="2GYNmLYlzKs" id="62" />
+      <edge source="9JFZKxc2g-oG-KKO2ryntw" target="_gZxGSks8F0" id="63" />
+      <edge source="paaVvMDXPEF8t5JNSU8APw" target="X07-c6KDixs" id="64" />
+      <edge source="hPs5-_BxNTIXYN2fVDZYWQ" target="9gXHcOIhB7s" id="65" />
+      <edge source="O03_DSZrIKuotEYz8yeleQ" target="CV9eHuJz-WQ" id="66" />
+      <edge source="ci7gK2kqyBN7uD-YseEOkg" target="nC2B-FCjp7w" id="67" />
+      <edge source="h0rXa-c8OI2rrvFV3wgy5g" target="JJvY8jJemqc" id="68" />
+      <edge source="KuCVfQqAd0o2BvSaPFeJdg" target="aZQsFdUa-bs" id="69" />
+      <edge source="DbGJb7MslZUfMuL4qtp2xw" target="bw5pKcUtg8Q" id="70" />
+      <edge source="C8ttBvWpzADxvVTQeFhPlQ" target="NWkBccBtGAw" id="71" />
+    </edges>
+  </graph>
+</gexf>
