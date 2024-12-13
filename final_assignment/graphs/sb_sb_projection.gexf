@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-12-13">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="type" type="string" />
+    </attributes>
+    <nodes>
+      <node id="anime" label="anime">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="comicbooks" label="comicbooks">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="harrypotter" label="harrypotter">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="movies" label="movies">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="music" label="music">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="starwars" label="starwars">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="dota2" label="dota2">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="gaming" label="gaming">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="leagueoflegends" label="leagueoflegends">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="minecraft" label="minecraft">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="pokemon" label="pokemon">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="skyrim" label="skyrim">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="starcraft" label="starcraft">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="tf2" label="tf2">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="adviceanimals" label="adviceanimals">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="circlejerk" label="circlejerk">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="facepalm" label="facepalm">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="funny" label="funny">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="jokes" label="jokes">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="askhistorians" label="askhistorians">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="askscience" label="askscience">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="explainlikeimfive" label="explainlikeimfive">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="science" label="science">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="space" label="space">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="todayilearned" label="todayilearned">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="youshouldknow" label="youshouldknow">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="drunk" label="drunk">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="food" label="food">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="frugal" label="frugal">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="guns" label="guns">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="lifehacks" label="lifehacks">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="motorcycles" label="motorcycles">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="progresspics" label="progresspics">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="sex" label="sex">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="conservative" label="conservative">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="conspiracy" label="conspiracy">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="libertarian" label="libertarian">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="news" label="news">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="offbeat" label="offbeat">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="politics" label="politics">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="truereddit" label="truereddit">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="worldnews" label="worldnews">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="breakingbad" label="breakingbad">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="community" label="community">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="doctorwho" label="doctorwho">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="gameofthrones" label="gameofthrones">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="himym" label="himym">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="mylittlepony" label="mylittlepony">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="startrek" label="startrek">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+      <node id="thewalkingdead" label="thewalkingdead">
+        <attvalues>
+          <attvalue for="0" value="subreddit" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="anime" target="harrypotter" id="0" weight="1" />
+      <edge source="anime" target="comicbooks" id="1" weight="1" />
+      <edge source="anime" target="leagueoflegends" id="2" weight="1" />
+      <edge source="anime" target="thewalkingdead" id="3" weight="1" />
+      <edge source="anime" target="space" id="4" weight="1" />
+      <edge source="anime" target="explainlikeimfive" id="5" weight="1" />
+      <edge source="anime" target="todayilearned" id="6" weight="1" />
+      <edge source="anime" target="pokemon" id="7" weight="1" />
+      <edge source="comicbooks" target="harrypotter" id="8" weight="2" />
+      <edge source="comicbooks" target="movies" id="9" weight="1" />
+      <edge source="comicbooks" target="leagueoflegends" id="10" weight="1" />
+      <edge source="comicbooks" target="thewalkingdead" id="11" weight="1" />
+      <edge source="comicbooks" target="space" id="12" weight="1" />
+      <edge source="comicbooks" target="gameofthrones" id="13" weight="1" />
+      <edge source="comicbooks" target="pokemon" id="14" weight="1" />
+      <edge source="harrypotter" target="leagueoflegends" id="15" weight="1" />
+      <edge source="harrypotter" target="thewalkingdead" id="16" weight="1" />
+      <edge source="harrypotter" target="space" id="17" weight="1" />
+      <edge source="harrypotter" target="pokemon" id="18" weight="1" />
+      <edge source="movies" target="music" id="19" weight="1" />
+      <edge source="movies" target="startrek" id="20" weight="1" />
+      <edge source="movies" target="offbeat" id="21" weight="1" />
+      <edge source="movies" target="gaming" id="22" weight="1" />
+      <edge source="movies" target="politics" id="23" weight="1" />
+      <edge source="movies" target="news" id="24" weight="1" />
+      <edge source="music" target="worldnews" id="25" weight="1" />
+      <edge source="music" target="offbeat" id="26" weight="1" />
+      <edge source="music" target="science" id="27" weight="1" />
+      <edge source="music" target="politics" id="28" weight="1" />
+      <edge source="starwars" target="breakingbad" id="29" weight="1" />
+      <edge source="starwars" target="adviceanimals" id="30" weight="1" />
+      <edge source="starwars" target="dota2" id="31" weight="1" />
+      <edge source="gaming" target="worldnews" id="32" weight="1" />
+      <edge source="gaming" target="funny" id="33" weight="1" />
+      <edge source="gaming" target="news" id="34" weight="1" />
+      <edge source="leagueoflegends" target="thewalkingdead" id="35" weight="1" />
+      <edge source="leagueoflegends" target="space" id="36" weight="1" />
+      <edge source="leagueoflegends" target="pokemon" id="37" weight="1" />
+      <edge source="pokemon" target="thewalkingdead" id="38" weight="1" />
+      <edge source="pokemon" target="space" id="39" weight="1" />
+      <edge source="pokemon" target="skyrim" id="40" weight="1" />
+      <edge source="skyrim" target="gameofthrones" id="41" weight="1" />
+      <edge source="adviceanimals" target="drunk" id="42" weight="1" />
+      <edge source="science" target="worldnews" id="43" weight="4" />
+      <edge source="science" target="space" id="44" weight="2" />
+      <edge source="science" target="offbeat" id="45" weight="4" />
+      <edge source="science" target="todayilearned" id="46" weight="1" />
+      <edge source="science" target="politics" id="47" weight="4" />
+      <edge source="science" target="news" id="48" weight="3" />
+      <edge source="space" target="truereddit" id="49" weight="1" />
+      <edge source="space" target="thewalkingdead" id="50" weight="1" />
+      <edge source="drunk" target="food" id="51" weight="1" />
+      <edge source="frugal" target="motorcycles" id="52" weight="1" />
+      <edge source="conservative" target="libertarian" id="53" weight="1" />
+      <edge source="conspiracy" target="politics" id="54" weight="1" />
+      <edge source="conspiracy" target="worldnews" id="55" weight="1" />
+      <edge source="conspiracy" target="news" id="56" weight="1" />
+      <edge source="conspiracy" target="libertarian" id="57" weight="1" />
+      <edge source="libertarian" target="truereddit" id="58" weight="1" />
+      <edge source="libertarian" target="startrek" id="59" weight="1" />
+      <edge source="libertarian" target="offbeat" id="60" weight="1" />
+      <edge source="news" target="worldnews" id="61" weight="9" />
+      <edge source="news" target="truereddit" id="62" weight="2" />
+      <edge source="news" target="startrek" id="63" weight="1" />
+      <edge source="news" target="politics" id="64" weight="5" />
+      <edge source="offbeat" target="worldnews" id="65" weight="1" />
+      <edge source="offbeat" target="truereddit" id="66" weight="1" />
+      <edge source="offbeat" target="politics" id="67" weight="2" />
+      <edge source="offbeat" target="doctorwho" id="68" weight="1" />
+      <edge source="politics" target="worldnews" id="69" weight="4" />
+      <edge source="politics" target="truereddit" id="70" weight="2" />
+      <edge source="politics" target="startrek" id="71" weight="1" />
+      <edge source="truereddit" target="worldnews" id="72" weight="1" />
+      <edge source="truereddit" target="startrek" id="73" weight="1" />
+      <edge source="worldnews" target="startrek" id="74" weight="1" />
+      <edge source="doctorwho" target="gameofthrones" id="75" weight="1" />
+    </edges>
+  </graph>
+</gexf>
